@@ -1,0 +1,26 @@
+Package: smokypalette
+Title: Colour Palettes from the Great Smoky Mountains for Scientific Figures
+Version: 0.1.0
+Authors@R:
+    person("Denis", "Mogilenko", email = "mogilenko@uchicago.edu", role = c("aut", "cre"))
+Description: Qualitative (5, 7 and 13 colour), sequential and diverging colour
+    palettes sampled from photographs of rust-stained slate, lichen, moss and
+    hazy ridgelines in the Great Smoky Mountains. Hues are taken from the
+    photographs; lightness and chroma are tuned in the OKLCH colour space so
+    that colours stay distinguishable in print and under colour vision
+    deficiency. Includes 'ggplot2' scales and base graphics helpers.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 3.5.0)
+Imports:
+    graphics,
+    grDevices
+Suggests:
+    ggplot2 (>= 3.3.0),
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/MogilenkoLab/smoky-palette
+BugReports: https://github.com/MogilenkoLab/smoky-palette/issues
+Config/roxygen2/version: 8.1.1
